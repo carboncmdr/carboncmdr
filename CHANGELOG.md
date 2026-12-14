@@ -1,5 +1,11 @@
 # Changelog
 
+### 变更（名册表去掉仓库 handle 前缀与宿主机列，2026-12-14）
+
+- **为什么改**：用户 2026-12-14 指出名册表里每个项目都带 `carboncmdr/` 前缀，跟表头已说明的归属语境重复、太长不好看；`Host machine` 列全员同一个值（`macmini&macbook`），纯占版面没有信息量。
+- **改了什么**：双语 `README.md` / `README_cn.md` 名册表——① 项目链接的显示文字由 `carboncmdr/xxx` 改为仓库名 `xxx`（`href` 仍指向完整地址，点击行为不变）；② 删除 `Host machine` / `宿主机` 整列（表头 + 6 行数据）；③ 表格上方引导句同步去掉宿主机字段表述。`.pi/APPEND_SYSTEM.md` 删掉「Host 列要手工同步」那句（列已不存在）。
+- **影响**：仅版面与措辞；链接不变、名册集合不变，`roster-sync-check.py` 已同步适配 3 列结构，实测两份 README 与 registry 一致。
+
 ### 变更（名册再移除 BackendEngineerAgent 与 NeuralCoreAgent，2026-12-10）
 
 - **为什么改**：用户 2026-12-10 第二批决定把 Anvil（BackendEngineerAgent）与 Ada（NeuralCoreAgent）从全局注册表移除，名下子项目 CC-BRIDGE / AgentCortex / ToolCallingRules 一并解绑；名册按「同批双语同步」规矩跟进。
