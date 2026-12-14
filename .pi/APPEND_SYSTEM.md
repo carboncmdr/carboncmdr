@@ -1,10 +1,10 @@
-# xhqing · 项目硬约束
+# carboncmdr · 项目硬约束
 
 身份与角色见本仓库根 `AGENTS.md`；团队通用规则见全局 `~/.pi/agent/AGENTS.md`，此处不重述。
 
 ## 这是什么
 
-GitHub 个人主页仓库（github.com/xhqing/xhqing），对外展示的**团队名册**与个人介绍。内容只有两份 README——`README.md`（英文）+ `README_cn.md`（简体中文）——加上 `VERSION` 与 `CHANGELOG.md`。**没有源码、没有构建、没有测试**，产物就是这两份文档。
+GitHub 个人主页仓库（github.com/carboncmdr/carboncmdr），对外展示的**团队名册**与个人介绍。内容只有两份 README——`README.md`（英文）+ `README_cn.md`（简体中文）——加上 `VERSION` 与 `CHANGELOG.md`。**没有源码、没有构建、没有测试**，产物就是这两份文档。
 
 ## 硬规则
 
