@@ -2,7 +2,7 @@
 
 🌐 **English** | [简体中文](README_cn.md)
 
-<h1>Hi there 👋 I'm Huaqing Xu</h1>
+<h1>Hi there 👋 I'm Carbon Commander</h1>
 
 <h3>Building an AI Agent organizational structure & Open-source AI Agent team capabilities</h3>
 
@@ -28,37 +28,30 @@ An OPC (one-person company): I personally run the whole agent organization — e
 <table>
   <tr>
     <th>Title · Agent project</th>
-    <th>Persona</th>
     <th>Subprojects (🌐 public · 🔒 private)</th>
   </tr>
   <tr>
-    <td><a href="https://github.com/carboncmdr/dev-agent">dev-agent</a><br/>Full-stack Engineer</td>
-    <td>🗺️ <b>Atlas</b></td>
+    <td><a href="https://github.com/carboncmdr/dev-agent">dev-agent</a><br/>Full-stack Engineer · Atlas</td>
     <td>🌐 <a href="https://github.com/carboncmdr/pi-harness">pi-harness</a> — independent fork of the Pi agent harness: coding-agent CLI, agent runtime, unified multi-provider LLM API, TUI components (TypeScript monorepo)<br/>🌐 <a href="https://github.com/carboncmdr/ghostty">ghostty</a> — independent fork of the Ghostty terminal: v1.3.1 baseline + clipboard-image-paste patch, cloud-built via GitHub Actions<br/>🌐 <a href="https://github.com/carboncmdr/cmux">cmux</a> — independent fork of the cmux terminal (Ghostty-based macOS terminal for AI coding agents): upstream release tag as the baseline plus our own close-confirmation behaviour, kept in sync with upstream tags<br/>🌐 <a href="https://github.com/carboncmdr/turn-diff">turn-diff</a> — per-turn git diff for pi: records a baseline each turn, reports what that turn changed (`/turn-diff` in a session, `turn-diff` in a terminal), pure git<br/>🌐 <a href="https://github.com/carboncmdr/XPilot">XPilot</a> — Xray-core proxy-node manager CLI (Python)<br/>🌐 <a href="https://github.com/carboncmdr/herdr-core">herdr-core</a> — persistent terminal runtime for coding agents (hc): attach/detach, cross-machine access and agent orchestration (our fork of herdrdev/herdr-core)</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/carboncmdr/quant-agent">quant-agent</a><br/>Quant Strategist</td>
-    <td>📐 <b>Mark</b></td>
+    <td><a href="https://github.com/carboncmdr/quant-agent">quant-agent</a><br/>Quant Strategist · Mark</td>
     <td>🌐 <a href="https://github.com/carboncmdr/Intraday">Intraday</a> — intraday-scale strategy research: order-flow (mbo) features, minute-level ML signals, walk-forward validation, execution-basis simulation<br/>🌐 <a href="https://github.com/carboncmdr/Swing">Swing</a> — day-K trend-following for US large caps, fully documented and backtest-validated on 20 years of data<br/>🌐 <a href="https://github.com/carboncmdr/gridtrader">gridtrader</a> — grid-trading strategy development &amp; backtesting tool (Python / backtrader)<br/>🔒 <a href="https://github.com/carboncmdr/NewsScoreStudy">NewsScoreStudy</a><br/>🔒 <a href="https://github.com/carboncmdr/hyperliquid-research-trial">hyperliquid-research-trial</a><br/>🔒 <a href="https://github.com/carboncmdr/hl-review">hl-review</a><br/>🔒 <a href="https://github.com/carboncmdr/market-data-backup">market-data-backup</a></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/carboncmdr/assistant-agent">assistant-agent</a><br/>Executive Assistant</td>
-    <td>👩‍💼 <b>Kit</b></td>
+    <td><a href="https://github.com/carboncmdr/assistant-agent">assistant-agent</a><br/>Executive Assistant · Kit</td>
     <td>🌐 <a href="https://github.com/carboncmdr/carboncmdr">carboncmdr</a> — this profile repository<br/>🌐 <a href="https://github.com/carboncmdr/ark-key-pool">ark-key-pool</a> — pi extension that keeps a pool of Volcano Ark (Agent Plan) API keys and switches to the next one automatically when quota or validity runs out (cooldown shared across processes)<br/>🌐 <a href="https://github.com/carboncmdr/macmini-tmux">macmini-tmux</a> — one command to reach tmux on the Mac mini: session names are numbered automatically, reconnect by name, or attach to the most recent session<br/>🌐 <a href="https://github.com/carboncmdr/agents-infra">agents-infra</a> — the open-source distribution of the infrastructure every agent runs on: its `pi/agent/` directory mirrors the global `~/.pi/agent/` (rules, skills, extensions, scripts, docs) byte for byte, published one-way from the authoring MacBook (name history: CapabilityManagerAgent → TeamToolkit on 2026-11-05 → agents-infra on 2026-11-11); its `apps/` directory mirrors the configs of the terminal apps the agents themselves run in (ghostty, cmux) — the live files under `~/.config` are authoritative, and one publish script refreshes the mirror</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/carboncmdr/social-agent">social-agent</a><br/>Social Media Manager</td>
-    <td>🥂 <b>Gatsby</b></td>
+    <td><a href="https://github.com/carboncmdr/social-agent">social-agent</a><br/>Social Media Manager · Gatsby</td>
     <td>🌐 <a href="https://github.com/carboncmdr/blog">blog</a> — personal blog "藏经阁", a docsify site published at carboncmdr.github.io/blog; articles sync automatically from the social-agent article folder, drafts included</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/carboncmdr/trading-agent">trading-agent</a><br/>Day Trader</td>
-    <td>📈 <b>Victor</b></td>
+    <td><a href="https://github.com/carboncmdr/trading-agent">trading-agent</a><br/>Day Trader · Victor</td>
     <td>🌐 <a href="https://github.com/carboncmdr/TradingProofs">TradingProofs</a> — machine-checked Lean 4 + Mathlib proofs for fixed-fraction trading math (compounding growth, strong law, Kelly optimal f*)</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/carboncmdr/apply-agent">apply-agent</a><br/>Apply Optimizer</td>
-    <td>🎯 <b>Hopkins</b></td>
+    <td><a href="https://github.com/carboncmdr/apply-agent">apply-agent</a><br/>Apply Optimizer · Hopkins</td>
     <td>—</td>
   </tr>
 </table>
