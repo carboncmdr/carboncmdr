@@ -23,7 +23,7 @@
 
 An OPC (one-person company): I personally run the whole agent organization — every member except me is an AI Agent.
 
-**The full roster** (CEO → three direct reports + two squads · 6 specialized agents) — every member with their project repo, persona name, and subprojects:
+**The full roster** (CEO → three direct reports + two squads · 6 specialized agents) — every member with their project repo, agent name (written after the title) and subprojects:
 
 <table>
   <tr>
