@@ -110,7 +110,7 @@ The interesting part is not the roster — it's the machinery between the agents
 
 <a href="https://github.com/carboncmdr"><img src="https://img.shields.io/badge/GitHub-carboncmdr-181717?style=flat-square&logo=github" alt="GitHub" /></a>
 &nbsp;
-<img src="https://img.shields.io/badge/WeChat%20ID-xhqingxhqing-07C160?style=flat-square&logo=wechat&logoColor=white" alt="WeChat ID" />
+<img src="https://img.shields.io/badge/WeChat%20ID-carboncmdr-07C160?style=flat-square&logo=wechat&logoColor=white" alt="WeChat ID" />
 &nbsp;
 <a href="mailto:huaqing.xu.hk@gmail.com"><img src="https://img.shields.io/badge/Email-huaqing.xu.hk%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 &nbsp;
