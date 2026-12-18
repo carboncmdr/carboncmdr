@@ -1,5 +1,11 @@
 # Changelog
 
+### 变更（博客仓库改名与站点根路径，2026-12-18）
+
+- 博客仓库从 `carboncmdr/blog` 改名为 `carboncmdr/carboncmdr.github.io`，站点从 `/blog/` 迁到根路径；名册里的仓库链接、线上地址与「docsify 站点」的过时描述同步更新。
+
+
+
 ### 变更（名册表去掉仓库 handle 前缀与宿主机列，2026-12-14）
 
 - **为什么改**：用户 2026-12-14 指出名册表里每个项目都带 `carboncmdr/` 前缀，跟表头已说明的归属语境重复、太长不好看；`Host machine` 列全员同一个值（`macmini&macbook`），纯占版面没有信息量。
