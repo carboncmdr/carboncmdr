@@ -44,7 +44,7 @@ An OPC (one-person company): I personally run the whole agent organization — e
   </tr>
   <tr>
     <td><a href="https://github.com/carboncmdr/social-agent">social-agent</a><br/>Social Media Manager · Gatsby</td>
-    <td>🌐 <a href="https://github.com/carboncmdr/blog">blog</a> — personal blog "藏经阁", a docsify site published at carboncmdr.github.io/blog; articles sync automatically from the social-agent article folder, drafts included</td>
+    <td>🌐 <a href="https://github.com/carboncmdr/carboncmdr.github.io">blog</a> — personal blog "藏经阁", a statically generated site published at carboncmdr.github.io; articles sync automatically from the social-agent article folder, drafts included</td>
   </tr>
   <tr>
     <td><a href="https://github.com/carboncmdr/trading-agent">trading-agent</a><br/>Day Trader · Victor</td>
