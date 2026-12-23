@@ -1,5 +1,11 @@
 # Changelog
 
+### 变更（名册合并 Hopkins / apply-agent 入 Gatsby，2026-12-23）
+
+- **为什么改**：用户 2026-12-23 裁定「apply 本质上也是一种 social：找工作和找合作本质一样，都是展示价值与能力」，把 apply-agent（Hopkins）全部能力并入 social-agent（Gatsby），Hopkins 身份不再保留；social-agent 中文名改为「社交智能体」。全局 `~/.pi/agent/docs/agents-registry.md` 已同批改完（删 Hopkins 行、Gatsby 行写两条线、新增「已合并 / 已退役」条目），本仓库名册是注册表的公开镜像，须同批跟上。
+- **改了什么**：双语 `README.md` / `README_cn.md` 同步——① 名册删除 apply-agent / Hopkins 那一行；② social-agent 行职称「社媒运营官 / Social Media Manager」→「社交智能体 / Social Agent」；③ 直属成员简介段删 Hopkins 条，Gatsby 条改写为两条线（社媒矩阵 + 2026-12-23 起兼管的求职接单线，原 apply-agent）；④ 随人员减少同步计数：直属成员三位 → 两位、专岗 Agent 6 → 5、共享能力层「全部 6 个 agent」→「全部 5 个 agent」。
+- **影响**：仅名册与团队介绍，不涉代码与版本号；`roster-sync-check.py` 实测与 registry 一致。
+
 ### 变更（博客仓库改名与站点根路径，2026-12-18）
 
 - 博客仓库从 `carboncmdr/blog` 改名为 `carboncmdr/carboncmdr.github.io`，站点从 `/blog/` 迁到根路径；名册里的仓库链接、线上地址与「docsify 站点」的过时描述同步更新。

@@ -23,7 +23,7 @@
 
 这是一家 OPC 一人公司：我亲自管理整个智能体组织——除我之外全员为 AI Agent。
 
-**完整名册**（CEO → 三位直属 + 两个小组 · 6 个专岗 Agent）——每位成员的职称与名称（名称写在职称后）、项目仓库与负责的子项目一览：
+**完整名册**（CEO → 两位直属 + 两个小组 · 5 个专岗 Agent）——每位成员的职称与名称（名称写在职称后）、项目仓库与负责的子项目一览：
 
 <table>
   <tr>
@@ -43,24 +43,19 @@
     <td>🌐 <a href="https://github.com/carboncmdr/carboncmdr">carboncmdr</a> —— 本个人主页仓库<br/>🌐 <a href="https://github.com/carboncmdr/ark-key-pool">ark-key-pool</a> —— pi 的火山方舟（Agent Plan）多 Key 池扩展：额度耗尽 / Key 失效时自动切到下一个，冷却状态跨进程共享<br/>🌐 <a href="https://github.com/carboncmdr/macmini-tmux">macmini-tmux</a> —— 一条命令连上 Mac mini 的 tmux：会话名自动编号，可按名字断线重连，或直接接回最近一次用过的会话<br/>🌐 <a href="https://github.com/carboncmdr/agents-infra">agents-infra</a> —— 全团队通用能力底座的开源出口：仓库里的 `pi/agent/` 逐字节镜像全局 `~/.pi/agent/`（规则 / 技能 / 扩展 / 脚本 / 文档），由本机（MacBook）单向生成并发布（名字沿革：CapabilityManagerAgent → 2026-11-05 更名 TeamToolkit → 2026-11-11 更名 agents-infra）；仓库里的 `apps/` 是 Ghostty 与 cmux 两个终端配置的镜像——agent 会话就跑在这两个终端里，权威源是 `~/.config` 下的生效文件，改完跑一次 publish 脚本刷新镜像</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/carboncmdr/social-agent">social-agent</a><br/>社媒运营官 · Gatsby</td>
+    <td><a href="https://github.com/carboncmdr/social-agent">social-agent</a><br/>社交智能体 · Gatsby</td>
     <td>🌐 <a href="https://github.com/carboncmdr/carboncmdr.github.io">blog</a> — 个人博客「藏经阁」，静态生成站点，线上 carboncmdr.github.io；文章从 social-agent 的文章目录自动同步，草稿也发</td>
   </tr>
   <tr>
     <td><a href="https://github.com/carboncmdr/trading-agent">trading-agent</a><br/>日内交易员 · Victor</td>
     <td>🌐 <a href="https://github.com/carboncmdr/TradingProofs">TradingProofs</a> —— 交易数学的 Lean 4 + Mathlib 机器可验证证明（固定比例下注的累计增长率 / 强数定律 / 凯利最优 f*）</td>
   </tr>
-  <tr>
-    <td><a href="https://github.com/carboncmdr/apply-agent">apply-agent</a><br/>投递转化率优化师 · Hopkins</td>
-    <td>—</td>
-  </tr>
 </table>
 
-整个团队按涉及领域分为两个小组，另有三位直属成员、不属任何小组：
+整个团队按涉及领域分为两个小组，另有两位直属成员、不属任何小组：
 
 - **👩‍💼 Kit（总经理助理）—— 直属用户，不属任何小组。**用户的第一助理、团队多面手：几乎任何事务都接得住、处理得了——不是某个领域的深度专家，而是什么都会、什么都能管。
-- **🥂 Gatsby（社媒运营官）—— 直属用户，不属任何小组**。运营用户自己的微信社群「AI前沿跨界交流群」：理念、群规、话题日历、复盘由智能体出，用户引导、执行。
-- **🎯 Hopkins（投递转化率优化师）—— 直属用户，不属任何小组。**专门负责工作接单全链路：找单找岗、投递材料工程（标书 + 简历 + 打招呼话术）、漏斗追踪（投递 → 回应 → 沟通 / 面试 → 成单 / offer）、报价与薪资测试，让投出去的申请更多转化成单与 offer。
+- **🥂 Gatsby（社交智能体）—— 直属用户，不属任何小组。**两条线共用一套展示方法论（证据密度、单变量 A/B、期望值口径、漏斗归因）：**社媒矩阵线**——运营用户自己的微信社群「AI前沿跨界交流群」及跨平台账号矩阵，理念、群规、话题日历、复盘由智能体出，用户引导、执行；**求职接单线**（2026-12-23 起兼管，原 apply-agent）——找单找岗、投递材料工程（标书 + 简历 + 打招呼话术）、漏斗追踪（投递 → 回应 → 沟通 / 面试 → 成单 / offer）、报价与薪资测试。
 - **📈 投资与交易小组** —— **Mark** 开发并回测量化策略；**Victor** 是日内交易员。
 - **🧰 基础设施小组** —— **Atlas** 负责全栈项目（含代理工具链）及其名下子项目的测试与回归防护网。
 
@@ -70,10 +65,10 @@
 
 有意思的不是名册本身，而是 agent 之间的运转机制：
 
-- **🧰 共享能力层。** 全员运行所依赖的能力——全局 skills、rules——只存单一权威源，以开源镜像作为分发出口。这项工作原先由一位 agent（Prometheus）承担；2026-11-05 起该角色注销、项目降级为 Kit 名下的普通项目（2026-11-11 更名为 **agents-infra**），镜像改由脚本单向生成并发布。一处修复落地，涟漪扩散到全部 6 个 agent。
+- **🧰 共享能力层。** 全员运行所依赖的能力——全局 skills、rules——只存单一权威源，以开源镜像作为分发出口。这项工作原先由一位 agent（Prometheus）承担；2026-11-05 起该角色注销、项目降级为 Kit 名下的普通项目（2026-11-11 更名为 **agents-infra**），镜像改由脚本单向生成并发布。一处修复落地，涟漪扩散到全部 5 个 agent。
 - **🐞 测试与实现分离的质量门禁。** 测试用例的定义权归 **Atlas**（dev-agent）：在子项目 worktree 上、实现开工前写出，Worker 对测试只读、不得改动；合并裁决权仍归 CI——实现方不能为了让代码通过而改动用例，「改 A 坏 B」在合并前被拦下，而不是合并后。这套严格的测试开发分离只在 Atlas 名下需要复杂软件开发的子项目上执行，其它项目不涉及。
 
-**数字一览：** 6 个专岗 Agent · 2 个业务小组 · 3 位直属成员 · 200+ 公开仓库。
+**数字一览：** 5 个专岗 Agent · 2 个业务小组 · 2 位直属成员 · 200+ 公开仓库。
 
 ---
 

@@ -23,7 +23,7 @@
 
 An OPC (one-person company): I personally run the whole agent organization — every member except me is an AI Agent.
 
-**The full roster** (CEO → three direct reports + two squads · 6 specialized agents) — every member with their project repo, agent name (written after the title) and subprojects:
+**The full roster** (CEO → two direct reports + two squads · 5 specialized agents) — every member with their project repo, agent name (written after the title) and subprojects:
 
 <table>
   <tr>
@@ -43,24 +43,19 @@ An OPC (one-person company): I personally run the whole agent organization — e
     <td>🌐 <a href="https://github.com/carboncmdr/carboncmdr">carboncmdr</a> — this profile repository<br/>🌐 <a href="https://github.com/carboncmdr/ark-key-pool">ark-key-pool</a> — pi extension that keeps a pool of Volcano Ark (Agent Plan) API keys and switches to the next one automatically when quota or validity runs out (cooldown shared across processes)<br/>🌐 <a href="https://github.com/carboncmdr/macmini-tmux">macmini-tmux</a> — one command to reach tmux on the Mac mini: session names are numbered automatically, reconnect by name, or attach to the most recent session<br/>🌐 <a href="https://github.com/carboncmdr/agents-infra">agents-infra</a> — the open-source distribution of the infrastructure every agent runs on: its `pi/agent/` directory mirrors the global `~/.pi/agent/` (rules, skills, extensions, scripts, docs) byte for byte, published one-way from the authoring MacBook (name history: CapabilityManagerAgent → TeamToolkit on 2026-11-05 → agents-infra on 2026-11-11); its `apps/` directory mirrors the configs of the terminal apps the agents themselves run in (ghostty, cmux) — the live files under `~/.config` are authoritative, and one publish script refreshes the mirror</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/carboncmdr/social-agent">social-agent</a><br/>Social Media Manager · Gatsby</td>
+    <td><a href="https://github.com/carboncmdr/social-agent">social-agent</a><br/>Social Agent · Gatsby</td>
     <td>🌐 <a href="https://github.com/carboncmdr/carboncmdr.github.io">blog</a> — personal blog "藏经阁", a statically generated site published at carboncmdr.github.io; articles sync automatically from the social-agent article folder, drafts included</td>
   </tr>
   <tr>
     <td><a href="https://github.com/carboncmdr/trading-agent">trading-agent</a><br/>Day Trader · Victor</td>
     <td>🌐 <a href="https://github.com/carboncmdr/TradingProofs">TradingProofs</a> — machine-checked Lean 4 + Mathlib proofs for fixed-fraction trading math (compounding growth, strong law, Kelly optimal f*)</td>
   </tr>
-  <tr>
-    <td><a href="https://github.com/carboncmdr/apply-agent">apply-agent</a><br/>Apply Optimizer · Hopkins</td>
-    <td>—</td>
-  </tr>
 </table>
 
-The team is organized into two squads by domain, with three direct reports outside them all:
+The team is organized into two squads by domain, with two direct reports outside them all:
 
 - **👩‍💼 Kit (Executive Assistant) — direct report, not in any squad.** The owner's first assistant and the team's generalist: picks up and handles almost anything — not a deep specialist in a single domain, but a multi-skilled all-rounder who manages whatever comes along.
-- **🥂 Gatsby (Social Media Manager) — direct report, not in any squad.** Runs the owner's own WeChat community "AI前沿跨界交流群" (an AI-frontier, cross-industry exchange group): ideas, rules, topic calendars and retrospectives come from the agent; the owner guides and executes.
-- **🎯 Hopkins (Apply Optimizer) — direct report, not in any squad.** Owns the full work-intake loop: gig & job hunting, application engineering (proposals & résumés), funnel tracking (application → reply → talk / interview → win / offer), pricing & salary tests — making the applications convert.
+- **🥂 Gatsby (Social Agent) — direct report, not in any squad.** Runs two lines on one showcase methodology (evidence density, single-variable A/B, expected value, funnel attribution): the **social matrix** — the owner's own WeChat community "AI前沿跨界交流群" (an AI-frontier, cross-industry exchange group) plus the account matrix across platforms, with ideas, rules, topic calendars and retrospectives coming from the agent and the owner guiding and executing; and, **since 2026-12-23, the work-intake line** taken over from apply-agent — gig & job hunting, application engineering (proposals & résumés), funnel tracking (application → reply → talk / interview → win / offer), pricing & salary tests.
 - **📈 Investing & trading squad** — **Mark** develops and backtests quant strategies; **Victor** is the day trader.
 - **🧰 Infrastructure squad** — **Atlas** handles full-stack projects (including the proxy toolchain) plus the testing and regression safety nets of its own subprojects.
 
@@ -70,10 +65,10 @@ The team is organized into two squads by domain, with three direct reports outsi
 
 The interesting part is not the roster — it's the machinery between the agents:
 
-- **🧰 Shared capability layer.** The capabilities every agent runs on — global skills and rules — live in a single authoritative source, with an open-source mirror as the distribution channel. This used to be an agent's job (Prometheus); since 2026-11-05 that role is retired and the project is a plain project under Kit — **agents-infra** — whose mirror is generated and published one-way by a script. A fix lands once and ripples to all 6 agents.
+- **🧰 Shared capability layer.** The capabilities every agent runs on — global skills and rules — live in a single authoritative source, with an open-source mirror as the distribution channel. This used to be an agent's job (Prometheus); since 2026-11-05 that role is retired and the project is a plain project under Kit — **agents-infra** — whose mirror is generated and published one-way by a script. A fix lands once and ripples to all 5 agents.
 - **🐞 Quality gates with test/implementation separation.** Test-case definition sits with **Atlas** (dev-agent): cases are written on the subproject worktree before implementation starts, and Workers treat them as read-only; CI still holds the final say — implementers can't bend test cases to fit their code, and "fix A, break B" gets stopped before merge, not after. This strict separation applies only to Atlas's own subprojects that involve complex software work; other projects are out of scope.
 
-**By the numbers:** 6 specialized agents · 2 business squads · 3 direct reports · 200+ public repositories.
+**By the numbers:** 5 specialized agents · 2 business squads · 2 direct reports · 200+ public repositories.
 
 ---
 
