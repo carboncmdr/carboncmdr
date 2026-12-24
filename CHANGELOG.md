@@ -1,5 +1,11 @@
 # Changelog
 
+### 变更（求职接单线转回 Kit、Gatsby 职称改回「社媒运营」，2026-12-24）
+
+- **为什么改**：用户 2026-12-24 决定把 social-agent 的求职接单能力整套转回 assistant-agent（Kit），social-agent 只保留社媒运营一条线；其岗位中文名也从 2026-12-23 的「社交智能体」改回「社媒运营」。全局 `~/.pi/agent/docs/agents-registry.md` 已同批改完，本仓库名册是注册表的公开镜像，须同批跟上。
+- **改了什么**：双语 `README.md` / `README_cn.md` 同步——① social-agent 行职称由「社交智能体 / Social Agent」改为「社媒运营 / Social Media Operator」；② 直属成员简介段把求职接单线从 Gatsby 条移出、写到 Kit 条（2026-12-24 起兼管，原 apply-agent），Gatsby 条只剩社媒矩阵；③ 名册集合不变（apply-agent 行早先已删），计数不变。
+- **影响**：仅名册与团队介绍，不涉代码与版本号；`roster-sync-check.py` 实测与 registry 一致。
+
 ### 变更（名册合并 Hopkins / apply-agent 入 Gatsby，2026-12-23）
 
 - **为什么改**：用户 2026-12-23 裁定「apply 本质上也是一种 social：找工作和找合作本质一样，都是展示价值与能力」，把 apply-agent（Hopkins）全部能力并入 social-agent（Gatsby），Hopkins 身份不再保留；social-agent 中文名改为「社交智能体」。全局 `~/.pi/agent/docs/agents-registry.md` 已同批改完（删 Hopkins 行、Gatsby 行写两条线、新增「已合并 / 已退役」条目），本仓库名册是注册表的公开镜像，须同批跟上。
