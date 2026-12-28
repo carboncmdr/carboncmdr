@@ -32,7 +32,7 @@
   </tr>
   <tr>
     <td><a href="https://github.com/carboncmdr/dev-agent">dev-agent</a><br/>全栈开发工程师 · Atlas</td>
-    <td>🌐 <a href="https://github.com/carboncmdr/pi-harness">pi-harness</a> —— Pi agent harness 独立分叉仓库：coding agent CLI / agent 运行时 / 统一多供应商 LLM API / TUI 组件库（TypeScript monorepo）<br/>🌐 <a href="https://github.com/carboncmdr/ghostty">ghostty</a> —— Ghostty 终端独立分叉仓库：v1.3.1 基线 +「Cmd+V 粘贴剪贴板图片为路径」补丁，GitHub Actions 云构建<br/>🌐 <a href="https://github.com/carboncmdr/light-cmux">light-cmux</a> —— cmux 终端（基于 Ghostty 的 macOS 终端、面向 AI coding agents）的独立分叉仓库：以上游 release tag 为基线，叠加我们自己的关闭确认行为，随上游 tag 持续同步<br/> <a href="https://github.com/carboncmdr/XPilot">XPilot</a> —— Xray-core 节点管理 CLI（Python）<br/>🌐 <a href="https://github.com/carboncmdr/herdr-core">herdr-core</a> —— 面向编码 agent 的持久终端运行时 hc：支持 attach/detach、跨机访问与 agent 编排（我们 fork 自 herdrdev/herdr-core）</td>
+    <td>🌐 <a href="https://github.com/carboncmdr/pi-harness">pi-harness</a> —— Pi agent harness 独立分叉仓库：coding agent CLI / agent 运行时 / 统一多供应商 LLM API / TUI 组件库（TypeScript monorepo）<br/>🌐 <a href="https://github.com/carboncmdr/light-cmux">light-cmux</a> —— cmux 终端（基于 Ghostty 的 macOS 终端、面向 AI coding agents）的独立分叉仓库：以上游 release tag 为基线，叠加我们自己的关闭确认行为，随上游 tag 持续同步<br/>🌐 <a href="https://github.com/carboncmdr/xpilot">xpilot</a> —— Xray-core 节点管理 CLI（Python）</td>
   </tr>
   <tr>
     <td><a href="https://github.com/carboncmdr/quant-agent">quant-agent</a><br/>量化策略师 · Mark</td>
@@ -40,7 +40,7 @@
   </tr>
   <tr>
     <td><a href="https://github.com/carboncmdr/assistant-agent">assistant-agent</a><br/>总经理助理 · Kit</td>
-    <td>🌐 <a href="https://github.com/carboncmdr/carboncmdr">carboncmdr</a> —— 本个人主页仓库<br/>🌐 <a href="https://github.com/carboncmdr/ark-key-pool">ark-key-pool</a> —— pi 的火山方舟（Agent Plan）多 Key 池扩展：额度耗尽 / Key 失效时自动切到下一个，冷却状态跨进程共享<br/>🌐 <a href="https://github.com/carboncmdr/macmini-tmux">macmini-tmux</a> —— 一条命令连上 Mac mini 的 tmux：会话名自动编号，可按名字断线重连，或直接接回最近一次用过的会话<br/>🌐 <a href="https://github.com/carboncmdr/agents-infra">agents-infra</a> —— 全团队通用能力底座的开源出口：仓库里的 `pi/agent/` 逐字节镜像全局 `~/.pi/agent/`（规则 / 技能 / 扩展 / 脚本 / 文档），由本机（MacBook）单向生成并发布（名字沿革：CapabilityManagerAgent → 2026-11-05 更名 TeamToolkit → 2026-11-11 更名 agents-infra）；仓库里的 `apps/` 是 Ghostty 与 cmux 两个终端配置的镜像——agent 会话就跑在这两个终端里，权威源是 `~/.config` 下的生效文件，改完跑一次 publish 脚本刷新镜像</td>
+    <td>🌐 <a href="https://github.com/carboncmdr/carboncmdr">carboncmdr</a> —— 本个人主页仓库<br/>🌐 <a href="https://github.com/carboncmdr/ark-key-pool">ark-key-pool</a> —— pi 的火山方舟（Agent Plan）多 Key 池扩展：额度耗尽 / Key 失效时自动切到下一个，冷却状态跨进程共享<br/>🌐 <a href="https://github.com/carboncmdr/macmini-tmux">macmini-tmux</a> —— 一条命令连上 Mac mini 的 tmux：会话名自动编号，可按名字断线重连，或直接接回最近一次用过的会话<br/>🌐 <a href="https://github.com/carboncmdr/agents-infra">agents-infra</a> —— 全团队通用能力底座的开源出口：仓库里的 `pi/agent/` 逐字节镜像全局 `~/.pi/agent/`（规则 / 技能 / 扩展 / 脚本 / 文档），由本机（MacBook）单向生成并发布（名字沿革：CapabilityManagerAgent → 2026-11-05 更名 TeamToolkit → 2026-11-11 更名 agents-infra）；仓库里的 `apps/` 是 light-cmux 终端配置的镜像——agent 会话就跑在这个终端里，权威源是 `~/.config` 下的生效文件，改完跑一次 publish 脚本刷新镜像</td>
   </tr>
   <tr>
     <td><a href="https://github.com/carboncmdr/social-agent">social-agent</a><br/>社媒运营 · Gatsby</td>
