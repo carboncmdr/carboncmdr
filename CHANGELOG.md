@@ -1,5 +1,11 @@
 # Changelog
 
+### 变更（名册移除 ghostty、herdr-core，XPilot 改小写 xpilot，2026-12-28）
+
+- **为什么改**：用户 2026-12-28 决定 ghostty 与 herdr-core 两个项目不再维护、从名册删除（ghostty 的配置也不再进 agents-infra 镜像，有 light-cmux 就够了）；XPilot 仓库名改为小写 `xpilot`，公开名册补上公开图标 🌐。全局 `~/.pi/agent/docs/agents-registry.md` 已同批改完，本仓库名册是注册表的公开镜像，须同批跟上。
+- **改了什么**：双语 `README.md` / `README_cn.md` 同步——① dev-agent 行删除 ghostty、herdr-core 两条；② `XPilot` 改为 🌐 `xpilot`（链接 `github.com/carboncmdr/xpilot`）；③ agents-infra 描述里的 `apps/` 镜像范围由「ghostty, cmux」改为「light-cmux」。
+- **影响**：仅名册与描述文字，不涉代码与版本号；`roster-sync-check.py` 在 PR 合并后复核一致。
+
 ### 变更（求职接单线转回 Kit、Gatsby 职称改回「社媒运营」，2026-12-24）
 
 - **为什么改**：用户 2026-12-24 决定把 social-agent 的求职接单能力整套转回 assistant-agent（Kit），social-agent 只保留社媒运营一条线；其岗位中文名也从 2026-12-23 的「社交智能体」改回「社媒运营」。全局 `~/.pi/agent/docs/agents-registry.md` 已同批改完，本仓库名册是注册表的公开镜像，须同批跟上。
