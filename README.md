@@ -32,7 +32,7 @@ An OPC (one-person company): I personally run the whole agent organization — e
   </tr>
   <tr>
     <td><a href="https://github.com/carboncmdr/dev-agent">dev-agent</a><br/>Full-stack Engineer · Atlas</td>
-    <td>🌐 <a href="https://github.com/carboncmdr/pi-harness">pi-harness</a> — independent fork of the Pi agent harness: coding-agent CLI, agent runtime, unified multi-provider LLM API, TUI components (TypeScript monorepo)<br/>🌐 <a href="https://github.com/carboncmdr/cmdr">cmdr</a> — macOS terminal built on libghostty (fork of cmux), extended with plugin-provided visual and text-editing tools<br/>🌐 <a href="https://github.com/carboncmdr/xpilot">xpilot</a> — Xray-core proxy-node manager CLI (Python)</td>
+    <td>🌐 <a href="https://github.com/carboncmdr/pi-harness">pi-harness</a> — independent fork of the Pi agent harness: coding-agent CLI, agent runtime, unified multi-provider LLM API, TUI components (TypeScript monorepo)<br/>🌐 <a href="https://github.com/carboncmdr/cmdr">cmdr</a> — macOS terminal built on libghostty (fork of cmux), extended with plugin-provided visual and text-editing tools<br/>🌐 <a href="https://github.com/carboncmdr/xpilot">xpilot</a> — Xray-core proxy-node manager CLI (Python)<br/>🌐 <a href="https://github.com/carboncmdr/orca-stably">orca-stably</a> — our own fork of Stably AI Orca (the AI coding agent IDE): upstream releases stay the baseline, with our own revisions synced forward on fork branches</td>
   </tr>
   <tr>
     <td><a href="https://github.com/carboncmdr/quant-agent">quant-agent</a><br/>Quant Strategist · Mark</td>
