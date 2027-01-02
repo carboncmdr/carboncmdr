@@ -1,5 +1,11 @@
 # Changelog
 
+### 变更（名册 light-cmux 改名为 cmdr，2027-01-02）
+
+- **为什么改**：`github.com/carboncmdr/light-cmux` 已改名为 `cmdr`（本地目录 `~/Developer/cmdr`），全局 `~/.pi/agent/docs/agents-registry.md` 的映射表已同步为 `cmdr`；本仓库名册是注册表的公开镜像，须同批跟上。
+- **改了什么**：双语 `README.md` / `README_cn.md` 同步——① dev-agent 行子项目 `light-cmux` 改为 `cmdr`（链接 `github.com/carboncmdr/cmdr`）并更新描述语；② agents-infra 描述里的终端 App 名由 `light-cmux` 改为 `cmdr`；③ 同步清掉 `roster-sync/allowlist.json` 里 `cmux` ↔ `light-cmux` 的旧豁免。
+- **影响**：仅名册与描述文字，不涉代码与版本号；`roster-sync-check.py` 实测两份 README 均与 registry 一致。
+
 ### 变更（名册移除 ghostty、herdr-core，XPilot 改小写 xpilot，2026-12-28）
 
 - **为什么改**：用户 2026-12-28 决定 ghostty 与 herdr-core 两个项目不再维护、从名册删除（ghostty 的配置也不再进 agents-infra 镜像，有 light-cmux 就够了）；XPilot 仓库名改为小写 `xpilot`，公开名册补上公开图标 🌐。全局 `~/.pi/agent/docs/agents-registry.md` 已同批改完，本仓库名册是注册表的公开镜像，须同批跟上。
