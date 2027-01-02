@@ -32,7 +32,7 @@
   </tr>
   <tr>
     <td><a href="https://github.com/carboncmdr/dev-agent">dev-agent</a><br/>全栈开发工程师 · Atlas</td>
-    <td>🌐 <a href="https://github.com/carboncmdr/pi-harness">pi-harness</a> —— Pi agent harness 独立分叉仓库：coding agent CLI / agent 运行时 / 统一多供应商 LLM API / TUI 组件库（TypeScript monorepo）<br/>🌐 <a href="https://github.com/carboncmdr/cmdr">cmdr</a> —— 基于 libghostty 的 macOS 终端（分叉自 cmux），通过插件扩展可视化与文本编辑工具<br/>🌐 <a href="https://github.com/carboncmdr/xpilot">xpilot</a> —— Xray-core 节点管理 CLI（Python）</td>
+    <td>🌐 <a href="https://github.com/carboncmdr/pi-harness">pi-harness</a> —— Pi agent harness 独立分叉仓库：coding agent CLI / agent 运行时 / 统一多供应商 LLM API / TUI 组件库（TypeScript monorepo）<br/>🌐 <a href="https://github.com/carboncmdr/cmdr">cmdr</a> —— 基于 libghostty 的 macOS 终端（分叉自 cmux），通过插件扩展可视化与文本编辑工具<br/>🌐 <a href="https://github.com/carboncmdr/xpilot">xpilot</a> —— Xray-core 节点管理 CLI（Python）<br/>🌐 <a href="https://github.com/carboncmdr/orca-stably">orca-stably</a> —— Stably AI Orca（AI coding agent IDE）的自建分叉仓库：以「上游最新版为基线 + 我们自己的修订」持续同步上游，修订经 fork 分支推进</td>
   </tr>
   <tr>
     <td><a href="https://github.com/carboncmdr/quant-agent">quant-agent</a><br/>量化策略师 · Mark</td>
